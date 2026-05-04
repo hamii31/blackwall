@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Blackwall - Bettercap
+Exec=bash -c 'sleep 5 && sudo bettercap -iface wlan0 -eval "set api.rest.username bettercap; set api.rest.password bettercap; set api.rest.port 8081; api.rest on; net.probe on; net.recon on"'
+Hidden=false
+NoDisplay=true
+X-GNOME-Autostart-enabled=true

@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Blackwall - Anomaly Engine
+Exec=bash -c 'sleep 7 && python3 __INSTALL_DIR__/blackwall.py'
+Hidden=false
+NoDisplay=true
+X-GNOME-Autostart-enabled=true

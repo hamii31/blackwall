@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Blackwall - Proxy
+Exec=bash -c 'sleep 8 && python3 __INSTALL_DIR__/proxy.py'
+Hidden=false
+NoDisplay=true
+X-GNOME-Autostart-enabled=true

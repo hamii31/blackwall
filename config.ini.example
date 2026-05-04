@@ -1,0 +1,38 @@
+; Blackwall config — edit these to match your environment
+
+[capture]
+; Wireless interface to put into monitor mode
+wlan_interface = wlan0
+; Monitor mode interface name (Kismet creates this automatically)
+monitor_interface = wlan0mon
+
+[network]
+; Your home subnet (used for cross-referencing air vs LAN)
+home_subnet = 192.168.1.
+; Your machine's IP — gets a "(you)" tag in LAN map
+my_ip = 192.168.1.19
+
+[kismet]
+url = http://localhost:2501
+; CHANGE THESE to match /etc/kismet/kismet.conf httpd_username + httpd_password
+user = admin
+password = admin
+
+[bettercap]
+url = http://localhost:8081
+user = bettercap
+password = bettercap
+
+[tshark]
+url = http://localhost:8082
+port = 8082
+
+[blackwall]
+url = http://localhost:8083
+port = 8083
+
+[paths]
+; Where the HUD HTML is installed
+hud = ~/.local/share/blackwall/hud.html
+; SQLite database for alert/device history
+database = ~/.local/share/blackwall/blackwall.db

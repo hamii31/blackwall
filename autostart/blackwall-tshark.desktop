@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Blackwall - tshark feed
+Exec=bash -c 'sleep 6 && sudo python3 __INSTALL_DIR__/tshark_feed.py'
+Hidden=false
+NoDisplay=true
+X-GNOME-Autostart-enabled=true

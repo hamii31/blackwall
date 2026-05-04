@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Blackwall - HUD
+Exec=bash -c 'sleep 12 && xdg-open http://localhost:8080/hud.html'
+Hidden=false
+NoDisplay=true
+X-GNOME-Autostart-enabled=true

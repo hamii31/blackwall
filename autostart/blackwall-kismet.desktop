@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Blackwall - Kismet
+Exec=bash -c 'sleep 3 && sudo kismet -c wlan0 --no-ncurses'
+Hidden=false
+NoDisplay=true
+X-GNOME-Autostart-enabled=true
